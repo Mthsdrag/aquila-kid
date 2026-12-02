@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grupo VIP | Ofertas e Novidades Exclusivas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: linear-gradient(180deg, #FFF7F5 0%, #EEF4FF 100%);
+      color: #1F2937;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .card {
+      background: #FFFFFF;
+      width: 100%;
+      max-width: 410px;
+      border-radius: 26px;
+      padding: 34px 24px;
+      text-align: center;
+      box-shadow: 0 14px 34px rgba(31, 41, 55, 0.09);
+      border: 1px solid #EAEFF5;
+    }
+    .logo-wrap {
+      width: 104px;
+      height: 104px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: #FFF0EE;
+      border: 3px solid #FF6B6B;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-size: 40px;
+    }
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .badge {
+      display: inline-block;
+      background: #DCFCE7;
+      color: #15803D;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 5px 14px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 27px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+    .subtitle {
+      font-size: 14.5px;
+      color: #4B5563;
+      margin-bottom: 22px;
+      line-height: 1.55;
+    }
+    .perks {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      text-align: left;
+      font-size: 13.5px;
+      color: #334155;
+    }
+    .perks div {
+      padding: 4px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 15.5px;
+      transition: transform 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-whats {
+      background: #25D366;
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.32);
+    }
+    .btn-insta {
+      background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(221, 42, 123, 0.22);
+    }
+    .footer {
+      margin-top: 18px;
+      font-size: 12px;
+      color: #94A3B8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo-wrap" id="logo-box">🛍️</div>
+    <span class="badge">Acesso Gratuito • Vagas Limitadas</span>
+    <h1 id="titulo-loja">Grupo VIP de Ofertas</h1>
+    <p class="subtitle" id="subtitulo-loja">Entre para o nosso grupo exclusivo no WhatsApp e receba novidades, lançamentos e promoções antes de todo mundo!</p>
+
+    <div class="perks">
+      <div>✅ Novidades e lançamentos em primeira mão</div>
+      <div>✅ Ofertas e descontos exclusivos do grupo</div>
+      <div>✅ Atendimento rápido direto no WhatsApp</div>
+    </div>
+
+    <a id="btn-grupo" class="btn btn-whats" href="#" target="_blank">
+      💬 Entrar no Grupo VIP Agora
+    </a>
+
+    <a id="btn-insta" class="btn btn-insta" href="#" target="_blank">
+      📸 Conhecer Nosso Instagram
+    </a>
+
+    <p class="footer" id="rodape-loja">Compra 100% segura • Atendimento Digital</p>
+  </div>
+
+  <!-- =========================================================
+       DADOS CONFIGURADOS (ATUALIZE LOGO E INSTAGRAM QUANDO ELA MANDAR)
+  ========================================================== -->
+  <script>
+    const DADOS = {
+      nomeMarca: "Aquarina Kids",
+      linkGrupoWhats: "https://chat.whatsapp.com/LrA9GU25WJwCuG5v97DFhP?s=cl&p=a&iam=2",
+      linkInstagram: "https://instagram.com/", // Troque pelo @ real quando ela mandar
+      arquivoLogo: "" // Quando ela mandar a logo, suba o arquivo no repo e coloque o nome aqui (ex: "logo.png")
+    };
+
+    document.title = `${DADOS.nomeMarca} | Grupo VIP & Instagram`;
+    document.getElementById("titulo-loja").textContent = DADOS.nomeMarca;
+    document.getElementById("btn-grupo").href = DADOS.linkGrupoWhats;
+    document.getElementById("btn-insta").href = DADOS.linkInstagram;
+    document.getElementById("rodape-loja").textContent = `${DADOS.nomeMarca} • Atendimento 100% Digital`;
+
+    if (DADOS.arquivoLogo) {
+      document.getElementById("logo-box").innerHTML = `<img src="${DADOS.arquivoLogo}" alt="${DADOS.nomeMarca}">`;
+    }
+  </script>
+</body>
+</html>
