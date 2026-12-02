@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Grupo VIP | Ofertas e Novidades Exclusivas</title>
+  <title>Áquila Kids | Grupo no WhatsApp e Instagram</title>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -123,25 +123,25 @@
 <body>
   <div class="card">
     <div class="logo-wrap" id="logo-box">🛍️</div>
-    <span class="badge">Acesso Gratuito • Vagas Limitadas</span>
-    <h1 id="titulo-loja">Grupo VIP de Ofertas</h1>
-    <p class="subtitle" id="subtitulo-loja">Entre para o nosso grupo exclusivo no WhatsApp e receba novidades, lançamentos e promoções antes de todo mundo!</p>
+    <span class="badge">Grupo no WhatsApp • Moda Infantil</span>
+    <h1 id="titulo-loja">Áquila Kids</h1>
+    <p class="subtitle" id="subtitulo-loja">Entre no nosso grupo do WhatsApp para acompanhar novidades, lançamentos e ofertas direto no seu celular!</p>
 
     <div class="perks">
-      <div>✅ Novidades e lançamentos em primeira mão</div>
-      <div>✅ Ofertas e descontos exclusivos do grupo</div>
-      <div>✅ Atendimento rápido direto no WhatsApp</div>
+      <div>✅ Novidades e lançamentos da loja</div>
+      <div>✅ Ofertas e promoções no grupo</div>
+      <div>✅ Atendimento rápido pelo WhatsApp</div>
     </div>
 
     <a id="btn-grupo" class="btn btn-whats" href="#" target="_blank">
-      💬 Entrar no Grupo VIP Agora
+      💬 Entrar no Grupo do WhatsApp
     </a>
 
     <a id="btn-insta" class="btn btn-insta" href="#" target="_blank">
       📸 Conhecer Nosso Instagram
     </a>
 
-    <p class="footer" id="rodape-loja">Compra 100% segura • Atendimento Digital</p>
+    <p class="footer" id="rodape-loja">Áquila Kids • Atendimento Digital</p>
   </div>
 
   <!-- =========================================================
@@ -149,17 +149,17 @@
   ========================================================== -->
   <script>
     const DADOS = {
-      nomeMarca: "Aquarina Kids",
+      nomeMarca: "Áquila Kids",
       linkGrupoWhats: "https://chat.whatsapp.com/LrA9GU25WJwCuG5v97DFhP?s=cl&p=a&iam=2",
       linkInstagram: "https://instagram.com/", // Troque pelo @ real quando ela mandar
       arquivoLogo: "" // Quando ela mandar a logo, suba o arquivo no repo e coloque o nome aqui (ex: "logo.png")
     };
 
-    document.title = `${DADOS.nomeMarca} | Grupo VIP & Instagram`;
+    document.title = `${DADOS.nomeMarca} | Grupo no WhatsApp e Instagram`;
     document.getElementById("titulo-loja").textContent = DADOS.nomeMarca;
     document.getElementById("btn-grupo").href = DADOS.linkGrupoWhats;
     document.getElementById("btn-insta").href = DADOS.linkInstagram;
-    document.getElementById("rodape-loja").textContent = `${DADOS.nomeMarca} • Atendimento 100% Digital`;
+    document.getElementById("rodape-loja").textContent = `${DADOS.nomeMarca} • Atendimento Digital`;
 
     if (DADOS.arquivoLogo) {
       document.getElementById("logo-box").innerHTML = `<img src="${DADOS.arquivoLogo}" alt="${DADOS.nomeMarca}">`;
